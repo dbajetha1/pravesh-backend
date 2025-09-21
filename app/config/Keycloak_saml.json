@@ -1,0 +1,17 @@
+{
+  "sp": {
+    "entityId": "http://localhost:5000/saml/metadata",
+    "assertionConsumerService": {
+      "url": "http://localhost:5000/saml/acs",
+      "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
+    }
+  },
+  "idp": {
+    "entityId": "http://keycloak.local/realms/myrealm",
+    "singleSignOnService": {
+      "url": "http://keycloak.local/realms/myrealm/protocol/saml",
+      "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect"
+    },
+    "x509cert": "MIIC...YOUR_IDP_CERT..."
+  }
+}
